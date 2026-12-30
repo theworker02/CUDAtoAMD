@@ -20,7 +20,7 @@
 - A bounded CUDA-syntax and PTX compilation route to AMD code objects through HIP tools.
 - FP32/mixed-precision GEMM subsets, optional C2C FFT, selected neural operators, graph capture/replay, and explicit Python bindings.
 - CUDA source inventory, toolchain discovery, wheel preflight, release validation and a GitHub Pages project site.
-- The project is source-available proprietary licensed; see [LICENSE](LICENSE).
+- The project uses the [MIT License](../../LICENSE).
 - It does not redistribute NVIDIA software, drivers or proprietary libraries; see [LEGAL.md](LEGAL.md) and [THIRD_PARTY.md](THIRD_PARTY.md).
 - Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 - Validate untrusted source trees, PTX and wheel inputs before execution. The toolchain deliberately rejects unsupported constructs instead of attempting unsafe implicit conversions.

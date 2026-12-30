@@ -5,19 +5,19 @@
 **Default branch:** `main`  
 **Primary language:** Python  
 **Status:** Diligence briefing only. **No acquisition has occurred** by virtue of this file.  
-**License:** Proprietary â€” sale, written commercial license, or completed asset transfer required (see root `LICENSE`).  
+**License:** [MIT](./LICENSE).
 **Valuation:** Not stated.  
 **Contact:** GitHub [@theworker02](https://github.com/theworker02) Â· [thanks.dev/u/gh/theworker02](https://thanks.dev/u/gh/theworker02)
 
-> Cloning or forking this repository does **not** grant production, redistribution, SaaS, OEM, or commercial rights.
+> The MIT License permits production use, redistribution, SaaS, OEM and commercial use.
 
 ---
 
 ## 1. Executive thesis
 
-<img src="assets/cudatoamd-logo.svg" width="720" alt="CUDAtoAMD Ã¢â‚¬â€ CUDA-oriented workflows, native AMD execution"> <a href="https://github.com/theworker02/CUDAtoAMD/releases"><img src="https://img.shields.io/github/v/release/theworker02/CUDAtoAMD?display_name=tag&sort=semver&label=release" alt="Latest release"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/theworker02/CUDAtoAMD" alt="source-available proprietary license"></a>
+<img src="assets/cudatoamd-logo.svg" width="720" alt="CUDAtoAMD Ã¢â‚¬â€ CUDA-oriented workflows, native AMD execution"> <a href="https://github.com/theworker02/CUDAtoAMD/releases"><img src="https://img.shields.io/github/v/release/theworker02/CUDAtoAMD?display_name=tag&sort=semver&label=release" alt="Latest release"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/theworker02/CUDAtoAMD" alt="MIT license"></a>
 
-**Why a buyer cares:** CUDAtoAMD packages transferable product IP â€” source, docs, in-repo brand assets, and a diligence room under `docs/acquisition/` â€” under a clear proprietary posture so diligence can proceed without mistaking the repo for open source.
+**Why a buyer cares:** The source, documentation, brand assets and diligence materials in `docs/acquisition/` are available for review. The software uses the MIT License.
 
 ---
 
@@ -28,7 +28,7 @@
 | Product | CUDAtoAMD |
 | Repo | `theworker02/CUDAtoAMD` |
 | Language | Python |
-| Open source? | **No** â€” proprietary |
+| Open source? | Yes, MIT |
 | Rightsholder | theworker02 |
 | Diligence pack | `docs/acquisition/` |
 
@@ -39,7 +39,7 @@
 - A bounded CUDA-syntax and PTX compilation route to AMD code objects through HIP tools.
 - FP32/mixed-precision GEMM subsets, optional C2C FFT, selected neural operators, graph capture/replay, and explicit Python bindings.
 - CUDA source inventory, toolchain discovery, wheel preflight, release validation and a GitHub Pages project site.
-- The project is source-available proprietary licensed; see [LICENSE](LICENSE).
+- The project is MIT licensed; see [LICENSE](LICENSE).
 - It does not redistribute NVIDIA software, drivers or proprietary libraries; see [LEGAL.md](LEGAL.md) and [THIRD_PARTY.md](THIRD_PARTY.md).
 - Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 - Validate untrusted source trees, PTX and wheel inputs before execution. The toolchain deliberately rejects unsupported constructs instead of attempting unsafe implicit conversions.
@@ -49,7 +49,7 @@
 
 ## 3. Problem / opportunity
 
-Teams evaluating CUDAtoAMD typically need either (a) a commercial right to run or embed it, or (b) outright ownership of the Product IP for strategic build-out. Public GitHub visibility without a proprietary license creates false assumptions about free production use. This brief and the linked data room make the commercial path explicit.
+Teams can run or embed the software under the MIT License. This brief and the linked data room cover the separate option of acquiring product assets.
 
 ---
 
@@ -159,7 +159,7 @@ Commercial terms (price, earnouts, escrow) are negotiated under NDA with counsel
 
 | Document | Purpose |
 |----------|---------|
-| `LICENSE` | Proprietary â€” no default grant |
+| `LICENSE` | MIT License |
 | `docs/acquisition/README.md` | Data-room index |
 | `docs/acquisition/EXECUTIVE_SUMMARY.md` | One-page thesis |
 | `README.md` | Product overview |
