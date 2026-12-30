@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/theworker02/CUDAtoAMD/releases"><img src="https://img.shields.io/github/v/release/theworker02/CUDAtoAMD?display_name=tag&sort=semver&label=release" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/theworker02/CUDAtoAMD" alt="source-available proprietary license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/theworker02/CUDAtoAMD" alt="MIT license"></a>
   <a href="https://github.com/theworker02/CUDAtoAMD"><img src="https://img.shields.io/badge/platform-Windows%20%2B%20ROCm-4866c6" alt="Windows and ROCm"></a>
   <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/status-experimental-f4a261" alt="Experimental status"></a>
 </p>
@@ -247,7 +247,7 @@ The GitHub Pages source lives in [`docs/site/`](docs/site/). Once Pages is enabl
 
 ## Security, legal and clean-room boundaries
 
-- The project is source-available proprietary licensed; see [LICENSE](LICENSE).
+- The project is MIT licensed; see [LICENSE](LICENSE).
 - It does not redistribute NVIDIA software, drivers or proprietary libraries; see [LEGAL.md](LEGAL.md) and [THIRD_PARTY.md](THIRD_PARTY.md).
 - Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 - Validate untrusted source trees, PTX and wheel inputs before execution. The toolchain deliberately rejects unsupported constructs instead of attempting unsafe implicit conversions.
@@ -263,7 +263,7 @@ Contributions should preserve the projectâ€™s clean-room and truthful-compa
 
 ## License
 
-**Source-available proprietary** — evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 ## Badges & release notes
 
